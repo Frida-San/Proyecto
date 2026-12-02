@@ -1,4 +1,4 @@
-{% extends 'plantilla.html' %}
+{% extends 'p.html' %}
 
 {% block titulo %}
     Contacto
@@ -8,18 +8,40 @@
     Contacto
 {% endblock %}
 
+{% block menu %}
+    <ul>
+        <li class="navlist">
+            <a class="navlia" href="/">Inicio</a>
+        </li>
+        <li class="navlist">
+            <a class="navlia" href="/login">Iniciar sesión</a>
+        </li>
+        <li class="navlist">
+            <a class="navlia" href="/post">Añadir publicación</a>
+        </li>
+    </ul>
+{% endblock %}
+
 {% block contenido %}
     <div>
-        <ul>
-            <li>
-                <a href="#" class="cont">Correo</a>
-            </li>
-            <li>
-                <a href="#" class="cont">Instagram</a>
-            </li>
-            <li>
-                <a href="#" class="cont">Discord</a>
-            </li>
-        </ul>
+        <a href="https://mail.google.com" class="contacto">
+            <i id="icono" class="fa-regular fa-envelope"></i>
+            Correo
+        </a>
+        <br>
+        <a href="https://www.instagram.com" class="contacto">
+            <i id="icono" class="fa-brands fa-instagram"></i>
+            Instagram
+        </a>
+        <br>
+        <a href="https://discord.com" class="contacto">
+            <i id="icono" class="fa-brands fa-discord"></i>
+            Discord
+        </a>
+        <br>
+        <a href="https://www.facebook.com" class="contacto">
+            <i id="icono" class="fa-brands fa-square-facebook"></i>
+            Facebook
+        </a>
     </div>
 {% endblock %}

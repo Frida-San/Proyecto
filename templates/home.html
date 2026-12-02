@@ -5,27 +5,21 @@
 {% endblock %}
 
 {% block pagina %}
-    Página de inicio    
+    Página de inicio
 {% endblock %}
 
 {% block menu %}
-    <ul class="nav nav-underline nav-fill">
-        <li class="nav-item">
-            <a class="nav-link active" href="/" class="menu">Inicio</a>
+    <ul>
+        <li class="navlist">
+            <a class="navlia" href="/">Inicio</a>
         </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/registro" class="menu">Registro</a>
+        <li class="navlist">
+            <a class="navlia" href="/login">Iniciar sesión</a>
         </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/login" class="menu">Inciar sesión</a>
+        <li class="navlist">
+            <a class="navlia" href="/post">Añadir publicación</a>
         </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/perfil" class="menu">Perfil</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/post" class="menu">Añadir publicación</a>
-        </li>
-    </ul>      
+    </ul>
 {% endblock %}
 
 {% block contenido %}

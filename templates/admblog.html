@@ -1,4 +1,4 @@
-{% extends 'plantilla.html' %}
+{% extends 'p.html' %}
 
 {% block titulo %}
     Blog
@@ -8,6 +8,21 @@
     Blog, guías y recursos
 {% endblock %}
 
+{% block menu %}
+    <ul>
+        <li class="navlist">
+            <a class="navlia" href="/">Inicio</a>
+        </li>
+        <li class="navlist">
+            <a class="navlia" href="/login">Iniciar sesión</a>
+        </li>
+        <li class="navlist">
+            <a class="navlia" href="/post">Añadir publicación</a>
+        </li>
+    </ul>
+{% endblock %}
+
 {% block contenido %}
-    <h3>En esta página se verán entradas de blog hechas por el equipo administrador, guias, tutoriales, etc</h3>
+    <p>En esta página se verán entradas de blog hechas por el equipo administrador, guias, tutoriales, etc</p>
+    <p>Hacer una lista de enlaces con información útil :)</p>
 {% endblock %}

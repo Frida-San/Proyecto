@@ -1,48 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!--Hoja de estilos CSS-->
-    <link rel="stylesheet" href="static/estilos.css"> 
+    <link rel="stylesheet" href="static/estilos.css">
     <!--Impoprtar FontAwesome-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/js/all.min.js" integrity="sha512-2+f4MxT8KwN4tUzw6/hv9kxKiix603S9kmBcix+0y0dBhd6zdaPOV1Thf1DM886pFZG+cAtmshBi8UBpo6m3JA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/js/brands.min.js" integrity="sha512-+tqlT9MG+P9Cfr3eMSpmGotMMBtM5CYfRVwnrU39EAddEfOyH2yrStiEZ/yU57B35reTdH7CbqxxJibmxXy65Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/js/all.min.js"
+        integrity="sha512-2+f4MxT8KwN4tUzw6/hv9kxKiix603S9kmBcix+0y0dBhd6zdaPOV1Thf1DM886pFZG+cAtmshBi8UBpo6m3JA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/js/brands.min.js"
+        integrity="sha512-+tqlT9MG+P9Cfr3eMSpmGotMMBtM5CYfRVwnrU39EAddEfOyH2yrStiEZ/yU57B35reTdH7CbqxxJibmxXy65Q=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <!--Importar fuentes desde Google Fonts-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
     <!--FUentes con import css-->
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Cal+Sans&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
     </style>
+    <link rel="icon" href="/static/img/C_byn_fav.ico" type="image/x-icon">
     <title>
-        CC | {% block titulo %} 
+        CC | {% block titulo %}
         {% endblock %}
     </title>
 </head>
 
 <body>
-    <nav> <!--Hacer jinja para link active. Lo del bootstrap del nav  link active se puede hacer con una clase de css "active", por ejemplo-->
+    <nav>
+        <!--Hacer jinja para link active. Lo del bootstrap del nav  link active se puede hacer con una clase de css "active", por ejemplo-->
         <div class="navbar">
             <div class="navitem" id="navlogo">
                 <a href="/">
-                <img class="imglogo" src="/static/img/CC_logo.png" alt="Common Cards">
+                    <img class="imglogo" src="/static/img/CC_color192.png" alt="Common Cards">
                 </a>
-                <a class="cal-sans-regular"  id="navtitle" href="/">Common Cards</a>
+                <a class="cal-sans-regular" id="navtitle" href="/">Common Cards</a>
             </div>
             <div class="navitem" id="navmenu">
-              <ul>
-                <li class="navlist">
-                    <a class="navlia" href="/">Inicio</a>
-                </li>
-                <li class="navlist">
-                    <a class="navlia" href="/login">Iniciar sesión</a>
-                </li>
-                <li class="navlist">
-                    <a class="navlia" href="/post">Añadir publicación</a>
-                </li>
-                </ul>  
+                {% block menu %}
+                    
+                {% endblock %}
             </div>
         </div>
     </nav>
@@ -50,11 +51,11 @@
     <main>
         <h1>
             {% block pagina %}
-                
+
             {% endblock %}
         </h1>
         {% block contenido %}
-            
+
         {% endblock %}
     </main>
 </body>
@@ -62,7 +63,7 @@
 <footer>
     <div class="fparent">
         <div class="fcolumn" id="fcolt">
-            <img id="minilog" src="/static/img/CC_doble_byn.png" alt="Common Cards">
+            <img id="minilog" src="/static/img/CC_byn192.png" alt="Common Cards">
             <h5 class="cal-sans-regular">Common cards</h5>
         </div>
         <div class="fcolumn" id="fcont1">

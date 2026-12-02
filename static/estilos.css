@@ -1,17 +1,4 @@
-/*GENERALES (diseño que se aplica a toda la plantilla)*/
-@media only screen and (max-width: 600px) {
-    body{
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-    }
-}
-
-*{
-    box-sizing: border-box;
-}
-
+/*FUENTES*/
 .cal-sans-regular {
   font-family: "Cal Sans", sans-serif;
   font-style: normal;
@@ -23,17 +10,39 @@
   font-style: normal;
 }
 
-/*DISEÑO DE ETIQUETAS*/
+/*GENERALES (diseño que se aplica a toda la plantilla)*/
+@media only screen and (max-width: 600px) {
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
+*{
+    box-sizing: border-box;
+}
 body{
     background-color: #FBFBFB;
     font-family: "Inter", sans-serif;
 }
-
+main{
+    margin: calc(1rem + 1vw);
+}
 a{
     color: black;
     text-decoration: none;
     font-weight: bold;
 }
+p{
+    color: black;
+    font-family: "Inter", sans-serif;
+    font-weight: 200;
+}
+h1{
+    font-size: calc(1rem + 1vw);
+}
+
 
 /*DISEÑO DE PLANTILLAS*/
 /*Grid del nav*/
@@ -182,6 +191,7 @@ h6{
     display: inline-block;
     white-space: nowrap;
     text-align: left;
+    align-self: left;
     list-style-type: none;
     padding-bottom: 6px;
     font-weight: 400;
@@ -235,4 +245,59 @@ h6{
         grid-column: 1/2;
         grid-row: 4/5;
     }
+}
+
+/*PÁGINA DE CONTACTO*/
+.contacto{
+    font-weight: 200;
+    font-size: calc(1rem + 1vw);
+}
+
+#icono{
+    width: calc(.5rem + 1vw);
+    height: calc(.5rem + 1vw);
+}
+
+/*LOGIN Y REGISTRO*/
+label{
+    font-size: calc(.5rem + 1vw);
+}
+#correo, #pass{
+    width: 100%;
+    padding: calc(.5rem + .3vw);
+    border: .7px solid gray;
+    border-radius: .5rem;
+}
+#enviar{
+    background-color: blue:
+    font-family: "Inter", sans-serif;
+    font-weight: 200;
+    font-size: calc(1rem + .5vw);
+    margin-top: 1rem;
+    padding: .5rem;
+    width: 100%;
+}
+/*grid del login*/
+#lgparent{
+    display: grid;
+    grid-template-rows: repeat(1, 1fr);
+    grid-template-columns: repeat(5, minmax(60px, auto));
+    flex-direction: row;
+    background-color: khaki;
+}
+#lgimg{
+    grid-column: 1/4;
+    grid-row: 1/2;
+    display: flex;
+    flex-direction: column;
+    background-color: rebeccapurple;
+}
+#lginp{
+    grid-column: 4/6;
+    grid-row: 1/2;
+    display: flex;
+    flex-direction: column;
+    margin: 1rem;
+    padding: 2rem;
+    background-color: violet;
 }

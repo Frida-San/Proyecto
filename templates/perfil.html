@@ -1,4 +1,4 @@
-{% extends 'plantilla.html' %}
+{% extends 'p.html' %}
 
 {% block titulo %}
     Perfil
@@ -9,21 +9,15 @@
 {% endblock %}
 
 {% block menu %}
-    <ul class="nav nav-underline nav-fill">
-        <li class="nav-item">
-            <a class="nav-link" href="/" class="menu">Inicio</a>
+    <ul>
+        <li class="navlist">
+            <a class="navlia" href="/">Inicio</a>
         </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/registro" class="menu">Registro</a>
+        <li class="navlist">
+            <a class="navlia" href="/login">Iniciar sesión</a>
         </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/login" class="menu">Inciar sesion</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link active" href="/perfil" class="menu">Perfil</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/post" class="menu">Anadir publicacion</a>
+        <li class="navlist">
+            <a class="navlia" href="/post">Añadir publicación</a>
         </li>
     </ul>
 {% endblock %}

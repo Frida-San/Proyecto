@@ -1,4 +1,4 @@
-{% extends 'plantilla.html' %}
+{% extends 'p.html' %}
 
 {% block titulo %}
     Acerca de
@@ -6,6 +6,20 @@
 
 {% block pagina %}
     Acerca de nosotros
+{% endblock %}
+
+{% block menu %}
+    <ul>
+        <li class="navlist">
+            <a class="navlia" href="/">Inicio</a>
+        </li>
+        <li class="navlist">
+            <a class="navlia" href="/login">Iniciar sesión</a>
+        </li>
+        <li class="navlist">
+            <a class="navlia" href="/post">Añadir publicación</a>
+        </li>
+    </ul>
 {% endblock %}
 
 {% block contenido %}
@@ -21,9 +35,19 @@
         durante mucho tiempo yo no tuve una. Conocí el juego de cartas de Pokémon gracias a un juego incluido 
         en el emulador de la GameBoy incluido en la suscripción Online de la Nintendo Switch. Me gustó tanto
         que comencé a involucrarme en el TCG y eso me llevó a comenzar a coleccionar algunas cartas específicas.
-        <br> <br> Cuando me decidí a comenzar una colección, no tenía claro por dónde empezar. Algunos videos y
+
+        <br><br>Cuando me decidí a comenzar una colección, no tenía claro por dónde empezar. Algunos videos y
         tutoriales me dieron una guía bastante clara que me llevó a decidir comenzar por algunos Pokémones
         específicos y algunos Ilustradores cuyo estilo de dibujo me parecía impresionante.
+
+        <br><br>Sin embargo, al comenzar a adentrarme en la comunidad de TCG me di cuenta de un problema en 
+        particular: el mercado tiene enfoques muy específicos para comercializar e intercambiar. Casi todos los 
+        miembros interesados en coleccionar y dispuestos a intercambiar o vender estan interesados en los hits, por 
+        lo que muchas de las cartas que yo buscaba no estaban disponibes para intercambio o venta y terminaban en 
+        bulk.
+
+        <br><br>Es este problema el que me impulsó a construir este sitio. Creo que las personas necesitan un espacio 
+        para disfrutar de sus pasatiempos sin sentirse forzados a crear negocios, sino compartiendo intereses y aficiones.
     </p>
     
 {% endblock %}

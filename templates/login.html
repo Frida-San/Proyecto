@@ -1,43 +1,49 @@
-{% extends 'plantilla.html' %}
+{% extends 'p.html' %}
 
 {% block titulo %}
     Iniciar sesion
 {% endblock %}
 
 {% block pagina %}
-    Iniciar sesion
+    Inicia sesión en Common Cards
 {% endblock %}
 
 {% block menu %}
-    <ul class="nav nav-underline nav-fill">
-        <li class="nav-item">
-            <a class="nav-link " href="/" class="menu">Inicio</a>
+    <ul>
+        <li class="navlist">
+            <a class="navlia" href="/">Inicio</a>
         </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/registro" class="menu">Registro</a>
+        <li class="navlist">
+            <a class="navlia" href="/login">Iniciar sesión</a>
         </li>
-        <li class="nav-item">
-            <a class="nav-link active" href="/login" class="menu">Inciar sesion</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/perfil" class="menu">Perfil</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="/post" class="menu">Anadir publicacion</a>
+        <li class="navlist">
+            <a class="navlia" href="/post">Añadir publicación</a>
         </li>
     </ul>
 {% endblock %}
 
 {% block contenido %}
     <div>
-        <form action="/login" method="post">
-            <label for="correo">Correo: </label>
-            <input type="email" name="correo" id="correo">
-            <br>
-            <label for="pass">Contrasena: </label>
-            <input type="password" name="pass" id="pass">
-            <br>
-            <input type="submit" value="Iniciar Sesion">
-        </form>
+        
+    </div>
+
+    <div id="lgparent">
+        <div id="lgimg">
+            <h1>##PONER IMAGEN BONITA##
+            </h1>
+        </div>
+        <div id="lginp">
+            <form action="/login" method="post">
+                <label for="correo">Correo: </label>
+                <br>
+                <input type="email" name="correo" id="correo">
+                <br>
+                <label for="pass">Contraseña: </label>
+                <br>
+                <input type="password" name="pass" id="pass">
+                <input id="enviar" type="submit" value="Iniciar sesión">
+            </form>
+            <p>¿No tienes una cuenta? <a href="/registro.html">Regístrate aquí</a></p>
+        </div>
     </div>
 {% endblock %}
