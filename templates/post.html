@@ -24,10 +24,32 @@
 
 {% block contenido %}
     <div>
-        <form action="/post" method="post">
-            <textarea name="post" id="publi" cols="50" rows="10"></textarea>
+        <form action="{{ url_for('post') }}" method="post">
+            {{ postform.hidden_tag() }}
+
+            {{ postform.pTitulo.label(class="form-label") }}
+            {{ postform.pTitulo(class="form-control") }}
+            {% if postform.pTitulo.errors %}
+            <div class="text-danger">
+                {% for error in postform.pTitulo.errors %}
+                <small>{{error}}</small>
+                {% endfor %}
+            </div>
+            {% endif %}
             <br>
-            <input type="submit" value="Publicar">
+
+            {{ postform.pCont.label(class="form-label") }}
+            {{ postform.pCont(class="form-control") }}
+            {% if postform.pCont.errors %}
+            <div class="text-danger">
+                {% for error in postform.pCont.errors %}
+                <small>{{error}}</small>
+                {% endfor %}
+            </div>
+            {% endif %}
+            <br>
+            {{ postform.pSubmit(id="pSubmit", class="btn btn-primary") }}
+                <a href="{{ url_for('index' ) }}" class="btn btn-secondary">Cancelar</a>    
         </form>
     </div>
 {% endblock %}

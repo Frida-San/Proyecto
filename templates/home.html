@@ -23,5 +23,23 @@
 {% endblock %}
 
 {% block contenido %}
-    <p>En esta sección se verán entradas de cartas</p>
+    {% if indice %}
+        <table>
+            <tbody>
+                {% for campo in indice %}
+                    <tr>
+                        <td>
+                            <h3>{{campo.pTitulo}}</h3>
+                            <br>
+                            <p>{{campo.pCuerpo}}</p>
+                            <br>
+                            <small>{{campo.pFecha}}</small>
+                            <br>
+                            <small>{{campo.pAutor}}</small>
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% endif %}
 {% endblock %}

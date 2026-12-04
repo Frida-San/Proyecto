@@ -33,17 +33,35 @@
             </h1>
         </div>
         <div id="lginp">
-            <form action="/login" method="post">
-                <label for="correo">Correo: </label>
+            <form action="{{ url_for('login') }}" method="post">
+                {{ logform.hidden_tag() }}
+
+                {{ logform.lCorreo.label(class="form-label") }}
+                {{ logform.lCorreo(class="form-control") }}
+                {% if logform.lCorreo.errors %}
+                <div class="text-danger">
+                    {% for error in logform.lCorreo.errors %}
+                    <small>{{error}}</small>
+                    {% endfor %}
+                </div>
+                {% endif %}
                 <br>
-                <input type="email" name="correo" id="correo">
+
+                {{ logform.lPass.label(class="form-label") }}
+                {{ logform.lPass(class="form-control") }}
+                {% if logform.lPass.errors %}
+                <div class="text-danger">
+                    {% for error in logform.lPass.errors %}
+                    <small>{{error}}</small>
+                    {% endfor %}
+                </div>
+                {% endif %}
                 <br>
-                <label for="pass">Contraseña: </label>
-                <br>
-                <input type="password" name="pass" id="pass">
-                <input id="enviar" type="submit" value="Iniciar sesión">
+
+                {{ logform.lSubmit(id="lSubmit", class="btn btn-primary") }}
+                <a href="{{ url_for('index' ) }}" class="btn btn-secondary">Cancelar</a> 
             </form>
-            <p>¿No tienes una cuenta? <a href="/registro.html">Regístrate aquí</a></p>
+            <p>¿No tienes una cuenta? <a href="{{ url_for('registro') }}">Regístrate aquí</a></p>
         </div>
     </div>
 {% endblock %}

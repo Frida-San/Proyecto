@@ -23,5 +23,11 @@
 {% endblock %}
 
 {% block contenido %}
-    <p>Datos del perfil :P</p>
+    {% if datos %}
+        {% for Usuarios in datos %}
+            <h2>{{Usuarios.uNombre}}</h2>
+            <p>{{Usuarios.uApellidos}}</p>
+            <p>{{Usuarios.uCorreo}}</p>
+        {% endfor %}
+    {% endif %}
 {% endblock %}
