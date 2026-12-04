@@ -265,11 +265,10 @@ label{
 #correo, #pass{
     width: 100%;
     padding: calc(.5rem + .3vw);
-    border: .7px solid gray;
+    border: .7px solid;
     border-radius: .5rem;
 }
 #enviar{
-    background-color: blue:
     font-family: "Inter", sans-serif;
     font-weight: 200;
     font-size: calc(1rem + .5vw);
@@ -283,14 +282,13 @@ label{
     grid-template-rows: repeat(1, 1fr);
     grid-template-columns: repeat(5, minmax(60px, auto));
     flex-direction: row;
-    background-color: khaki;
 }
 #lgimg{
     grid-column: 1/4;
     grid-row: 1/2;
     display: flex;
-    flex-direction: column;
-    background-color: rebeccapurple;
+    flex-direction: row;
+    place-content: center;
 }
 #lginp{
     grid-column: 4/6;
@@ -299,5 +297,25 @@ label{
     flex-direction: column;
     margin: 1rem;
     padding: 2rem;
-    background-color: violet;
+}
+
+.Mareep{
+    width: calc(15rem + 2vw);
+    height: calc(20rem + 2vw);
+}
+
+@media(max-width: 640px){
+    #lgparent{
+        grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(2, minmax(60px, auto));
+        gap: 1%;
+    }
+    #lgimg{
+        grid-column: 1/2;
+        grid-row: 2/3;
+    }
+    #lginp{
+        grid-column: 1/2;
+        grid-row: 1/2;
+    }
 }
